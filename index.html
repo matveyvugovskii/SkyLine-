@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkyLine — Натяжні стелі</title>
+
+    <!-- Базові стилі та наші кастомні ефекти -->
+    <link rel="stylesheet" href="./style.css" />
+    <!-- Tailwind через CDN (можеш вимкнути, якщо не треба) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-[#040409] text-slate-100">
+    <!-- Фонові елементи -->
+    <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+      <div class="absolute -top-40 -left-40 h-96 w-96 rounded-full bg-cyan-500/40 blur-3xl blob"></div>
+      <div class="absolute top-40 -right-32 h-[26rem] w-[26rem] rounded-full bg-indigo-500/40 blur-3xl blob"></div>
+      <div class="absolute bottom-[-10rem] left-1/2 h-[28rem] w-[28rem] -translate-x-1/2 rounded-full bg-cyan-400/25 blur-3xl blob"></div>
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(148,163,184,0.20),_transparent_55%),radial-gradient(circle_at_bottom,_rgba(15,23,42,0.92),_#020617)]"></div>
+      <div class="absolute inset-0 opacity-[0.18] [background-image:radial-gradient(circle_at_1px_1px,#22d3ee,transparent_0)] [background-size:32px_32px]"></div>
+    </div>
+
+    <!-- Навбар -->
+    <header class="fixed top-0 inset-x-0 z-40 nav-backdrop">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 md:px-6 lg:px-8 lg:py-4">
+        <div class="flex items-center gap-3">
+          <div class="flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-tr from-cyan-400 to-indigo-500 shadow-lg shadow-cyan-500/40">
+            <span class="text-sm font-bold text-slate-950">S</span>
+          </div>
+          <div class="flex flex-col items-start">
+            <span class="text-sm font-semibold tracking-tight text-slate-100">
+              SkyLine
+            </span>
+            <span class="text-[11px] font-medium uppercase tracking-[0.2em] text-cyan-300/80">
+              Натяжні стелі
+            </span>
+          </div>
+        </div>
+
+        <nav class="hidden items-center gap-8 text-sm font-medium text-slate-300 md:flex">
+          <a href="#hero" class="hover:text-cyan-300">Головна</a>
+          <a href="#gallery" class="hover:text-cyan-300">Галерея</a>
+          <a href="#pricing" class="hover:text-cyan-300">Ціни</a>
+          <a href="#cta" class="hover:text-cyan-300">Контакт</a>
+        </nav>
+
+        <a
+          href="#cta"
+          class="hidden rounded-full border border-cyan-300/40 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-cyan-200/90 hover-glow-btn md:inline-flex"
+        >
+          Замовити консультацію
+        </a>
+      </div>
+    </header>
+
+    <main class="relative mx-auto mt-20 flex max-w-6xl flex-col gap-16 px-4 pb-20 pt-10 md:px-6 lg:px-8 lg:gap-24 lg:pt-16">
+      <!-- HERO -->
+      <section id="hero" class="grid gap-10 lg:grid-cols-[1.1fr_minmax(0,1.1fr)] lg:items-center section-fade visible">
+        <div>
+          <div class="inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-slate-900/60 px-3 py-1 text-[11px] font-medium text-cyan-100 shadow-lg shadow-cyan-500/10 floating">
+            <span class="h-1 w-1 rounded-full bg-cyan-400"></span>
+            <span>Преміум натяжні стелі під ключ · монтаж за 1 день</span>
+          </div>
+
+          <h1 class="mt-6 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl md:text-[3.25rem] lg:text-[3.5rem]">
+            <span class="gradient-text">
+              Ідеально рівні натяжні стелі,
+            </span>
+            <br />
+            <span class="text-slate-100">які змінюють ваш простір.</span>
+          </h1>
+
+          <p class="mt-5 max-w-xl text-sm leading-relaxed text-slate-300/90 sm:text-base">
+            Сучасні стелі з продуманим світлом, чіткою геометрією та бездоганною якістю.
+            Без пилу, шуму та зайвої метушні — результат, який виглядає як Pinterest-референс.
+          </p>
+
+          <div class="mt-7 flex flex-wrap items-center gap-4">
+            <a
+              href="#gallery"
+              class="hover-glow-btn inline-flex items-center justify-center rounded-full bg-gradient-to-r from-cyan-400 via-sky-400 to-indigo-500 px-7 py-3 text-sm font-semibold text-slate-950 shadow-[0_20px_60px_rgba(8,47,73,0.75)]"
+            >
+              Дивитися приклади стель
+            </a>
+            <a
+              href="#cta"
+              class="hover-glow-btn inline-flex items-center justify-center rounded-full border border-slate-600/70 bg-slate-950/70 px-6 py-3 text-sm font-semibold text-slate-100"
+            >
+              Отримати прорахунок
+            </a>
+          </div>
+
+          <div class="mt-7 flex flex-wrap items-center gap-5 text-xs text-slate-400">
+            <div class="flex items-center gap-2">
+              <span class="inline-flex h-4 w-4 items-center justify-center rounded-full bg-amber-400 text-[10px] font-bold text-slate-950">★</span>
+              <span>
+                4.9/5 · понад
+                <span class="text-slate-100"> 800 задоволених клієнтів</span>
+              </span>
+            </div>
+            <div class="h-4 w-px bg-slate-700/60 hidden sm:block"></div>
+            <div class="flex items-center gap-2">
+              <span class="inline-flex h-4 w-4 items-center justify-center rounded-full bg-cyan-400 text-[10px] font-bold text-slate-950">☎</span>
+              <span>Виїзд замірника — безкоштовно</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Фото-герой (локальний файл: ./images/hero-living-room.jpg) -->
+        <div class="relative h-[320px] overflow-hidden rounded-3xl border border-slate-700/60 bg-slate-900/80 shadow-[0_25px_80px_rgba(15,23,42,0.95)]">
+          <img
+            src="./images/izobrazhenie_viber_2021-10-08_13-27-09-400.jpg"
+            alt="Сучасна вітальня з натяжною стелею"
+            class="h-full w-full object-cover opacity-90"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-slate-950/10 to-slate-900/10"></div>
+          <div class="absolute bottom-5 left-5 right-5 flex items-center justify-between gap-4 rounded-2xl bg-slate-950/70 p-3 backdrop-blur">
+            <div class="text-xs text-slate-200">
+              <p class="text-[10px] uppercase tracking-[0.18em] text-cyan-300/90">
+                Реальний об&apos;єкт
+              </p>
+              <p class="text-sm font-semibold text-slate-50">
+                Паряща стеля з підсвіткою
+              </p>
+              <p class="text-[11px] text-slate-400">
+                Монтаж за 1 день · без пилу · гарантія 10 років
+              </p>
+            </div>
+            <div class="rounded-xl border border-cyan-300/40 bg-slate-900/80 px-3 py-2 text-right text-[11px] text-cyan-100">
+              <p class="text-[10px] uppercase tracking-[0.2em] text-cyan-300/90">
+                Площа
+              </p>
+              <p class="text-sm font-semibold text-cyan-100">24 м²</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ГАЛЕРЕЯ -->
+      <section id="gallery" class="section-fade visible mt-4">
+        <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.25em] text-cyan-300/90">
+              Галерея
+            </p>
+            <h2 class="mt-2 text-2xl font-semibold text-slate-50 md:text-3xl">
+              Живі інтер&apos;єри з натяжними стелями
+            </h2>
+          </div>
+          <p class="max-w-md text-sm text-slate-400">
+            Декілька референсів, щоб одразу побачити, як натяжні стелі виглядають у
+            вітальні, спальні та кухні-студії.
+          </p>
+        </div>
+
+        <div class="mt-6 grid gap-4 md:grid-cols-3">
+          <div class="hover-card overflow-hidden rounded-2xl border border-slate-800/80 bg-slate-900/60">
+            <img
+              src="./images/natyazhnoj-potolok-s-tochechnymi-svetilnikami-foto.jpg"
+              alt="Світла вітальня з натяжною стелею"
+              class="h-56 w-full object-cover"
+            />
+            <div class="p-3 text-xs text-slate-300">
+              Вітальня · матова стеля з точковими світильниками
+            </div>
+          </div>
+          <div class="hover-card overflow-hidden rounded-2xl border border-slate-800/80 bg-slate-900/60">
+            <img
+              src="./images/h690.jpg"
+              alt="Спальня з підсвіткою по периметру"
+              class="h-56 w-full object-cover"
+            />
+            <div class="p-3 text-xs text-slate-300">
+              Спальня · прихована підсвітка по периметру стелі
+            </div>
+          </div>
+          <div class="hover-card overflow-hidden rounded-2xl border border-slate-800/80 bg-slate-900/60">
+            <img
+              src="./images/kitchen_studio_projekt_305-1-min1.jpg"
+              alt="Кухня-студія з натяжною стелею"
+              class="h-56 w-full object-cover"
+            />
+            <div class="p-3 text-xs text-slate-300">
+              Кухня-студія · глянцева стеля, що візуально розширює простір
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ПРОСТІ ЦІНИ -->
+      <section id="pricing" class="section-fade visible">
+        <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.25em] text-cyan-300/90">
+              Ціни
+            </p>
+            <h2 class="mt-2 text-2xl font-semibold text-slate-50 md:text-3xl">
+              Орієнтовна вартість натяжних стель
+            </h2>
+          </div>
+          <p class="max-w-md text-sm text-slate-400">
+            Точну ціну рахуємо після вимірів, але ось базові орієнтири за м² для
+            різних типів приміщень.
+          </p>
+        </div>
+
+        <div class="mt-6 grid gap-4 md:grid-cols-3">
+          <div class="hover-card rounded-2xl border border-slate-800/80 bg-slate-950/80 p-5">
+            <p class="text-xs uppercase tracking-[0.2em] text-slate-400">Кімната</p>
+            <p class="mt-2 text-2xl font-semibold text-slate-50">від 399 ₴ / м²</p>
+            <p class="mt-2 text-sm text-slate-400">
+              Базові рішення для спальні, дитячої чи кабінету.
+            </p>
+          </div>
+          <div class="hover-card rounded-2xl border border-cyan-400/60 bg-slate-950/90 p-5 shadow-[0_25px_70px_rgba(8,47,73,0.85)]">
+            <p class="text-xs uppercase tracking-[0.2em] text-slate-400">Вітальня</p>
+            <p class="mt-2 text-2xl font-semibold text-slate-50">від 549 ₴ / м²</p>
+            <p class="mt-2 text-sm text-slate-400">
+              Стелі з підсвіткою, зонами та складнішою геометрією.
+            </p>
+          </div>
+          <div class="hover-card rounded-2xl border border-slate-800/80 bg-slate-950/80 p-5">
+            <p class="text-xs uppercase tracking-[0.2em] text-slate-400">Комерція</p>
+            <p class="mt-2 text-2xl font-semibold text-slate-50">від 699 ₴ / м²</p>
+            <p class="mt-2 text-sm text-slate-400">
+              Шоуруми, салони, офіси та великі площі.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section id="cta" class="section-fade visible">
+        <div class="gradient-bg relative overflow-hidden rounded-3xl p-[1px] shadow-[0_30px_80px_rgba(8,47,73,0.95)]">
+          <div class="relative flex flex-col gap-6 rounded-[22px] bg-slate-950/95 px-5 py-8 md:flex-row md:items-center md:justify-between md:px-8">
+            <div class="pointer-events-none absolute -left-16 top-0 h-48 w-48 rounded-full bg-cyan-300/35 blur-3xl"></div>
+            <div class="pointer-events-none absolute -right-20 bottom-0 h-52 w-52 rounded-full bg-indigo-500/35 blur-3xl"></div>
+            <div class="relative max-w-md">
+              <p class="text-xs font-semibold uppercase tracking-[0.25em] text-cyan-100/90">
+                Почати просто
+              </p>
+              <h2 class="mt-2 text-2xl font-semibold text-slate-50 md:text-3xl">
+                Залишіть контакти — ми покажемо, як може виглядати ваша стеля.
+              </h2>
+              <p class="mt-3 text-sm text-cyan-100/90">
+                Заповніть коротку форму, і ми надішлемо варіанти рішень разом з
+                орієнтовною вартістю саме для вашої кімнати.
+              </p>
+            </div>
+
+            <div class="relative w-full max-w-md space-y-4">
+              <div>
+                <label class="text-[11px] font-medium uppercase tracking-[0.18em] text-cyan-100/90">
+                  Ваш телефон або Telegram
+                </label>
+                <div class="mt-1 flex items-center rounded-full border border-cyan-200/40 bg-slate-950/80 px-3 py-2 text-sm text-slate-100">
+                  <input
+                    type="text"
+                    placeholder="+38 (0__) ___ __ __ або @username"
+                    class="w-full bg-transparent text-sm outline-none placeholder:text-slate-500"
+                  />
+                </div>
+              </div>
+              <button class="hover-glow-btn inline-flex w-full items-center justify-center rounded-full bg-gradient-to-r from-cyan-400 via-sky-400 to-indigo-500 px-5 py-2.5 text-sm font-semibold text-slate-950">
+                Отримати консультацію
+              </button>
+              <p class="text-[11px] text-cyan-100/90">
+                Ми не передаємо ваші дані третім особам. Менеджер зв&apos;яжеться з
+                вами протягом 20 хвилин у робочий час.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Простий футер -->
+    <footer class="border-t border-slate-800/80 bg-slate-950/95">
+      <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 py-4 text-[11px] text-slate-500 md:flex-row md:px-6 lg:px-8">
+        <span>© <span id="year"></span> SkyLine. Всі права захищені.</span>
+        <span>Натяжні стелі з любов&apos;ю до деталей.</span>
+      </div>
+    </footer>
+
+    <script>
+      // Просто підставляємо поточний рік у футері
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
